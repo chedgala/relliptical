@@ -185,11 +185,7 @@ You can also run `citation("relliptical")` in R.
 
 ## References
 
-* Fang, K. T., Kotz, S., & Ng, K. W. (2018). *Symmetric Multivariate and Related Distributions*. Chapman and Hall/CRC.
 * Galarza, C. E., Matos, L. A., Castro, L. M., & Lachos, V. H. (2022). Moments of the doubly truncated selection elliptical distributions with emphasis on the unified multivariate skew-*t* distribution. *Journal of Multivariate Analysis*, 189, 104944. [doi:10.1016/j.jmva.2021.104944](https://doi.org/10.1016/j.jmva.2021.104944)
-* Ho, H. J., Lin, T. I., Chen, H. Y., & Wang, W. L. (2012). Some results on the truncated multivariate *t* distribution. *Journal of Statistical Planning and Inference*, 142(1), 25–40. [doi:10.1016/j.jspi.2011.06.006](https://doi.org/10.1016/j.jspi.2011.06.006)
-* Neal, R. M. (2003). Slice sampling. *Annals of Statistics*, 31(3), 705–741.
-* Robert, C. P., & Casella, G. (2010). *Introducing Monte Carlo Methods with R*. Springer.
 * Valeriano, K. A. L., Galarza, C. E., & Matos, L. A. (2023). Moments and random number generation for the truncated elliptical family of distributions. *Statistics and Computing*, 33(1), 32. [doi:10.1007/s11222-022-10200-4](https://doi.org/10.1007/s11222-022-10200-4)
 
 ## Authors & Maintainer
