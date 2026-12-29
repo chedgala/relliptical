@@ -11,145 +11,17 @@ Rcpp::Rostream<true>&  Rcpp::Rcout = Rcpp::Rcpp_cout_get();
 Rcpp::Rostream<false>& Rcpp::Rcerr = Rcpp::Rcpp_cerr_get();
 #endif
 
-// rttrunc
-arma::mat rttrunc(int n, double nu, const arma::vec mu, const arma::mat Sigma, const arma::vec a, const arma::vec b, int burn, int lag);
-RcppExport SEXP _relliptical_rttrunc(SEXP nSEXP, SEXP nuSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type n(nSEXP);
-    Rcpp::traits::input_parameter< double >::type nu(nuSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type a(aSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type b(bSEXP);
-    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
-    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
-    rcpp_result_gen = Rcpp::wrap(rttrunc(n, nu, mu, Sigma, a, b, burn, lag));
-    return rcpp_result_gen;
-END_RCPP
-}
-// rtnormal
-arma::mat rtnormal(int n, const arma::vec mu, const arma::mat Sigma, const arma::vec a, const arma::vec b, int burn, int lag);
-RcppExport SEXP _relliptical_rtnormal(SEXP nSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type n(nSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type a(aSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type b(bSEXP);
-    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
-    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
-    rcpp_result_gen = Rcpp::wrap(rtnormal(n, mu, Sigma, a, b, burn, lag));
-    return rcpp_result_gen;
-END_RCPP
-}
-// rtPE
-arma::mat rtPE(int n, const double beta, const arma::vec mu, const arma::mat Sigma, const arma::vec a, const arma::vec b, int burn, int lag);
-RcppExport SEXP _relliptical_rtPE(SEXP nSEXP, SEXP betaSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type n(nSEXP);
-    Rcpp::traits::input_parameter< const double >::type beta(betaSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type a(aSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type b(bSEXP);
-    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
-    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
-    rcpp_result_gen = Rcpp::wrap(rtPE(n, beta, mu, Sigma, a, b, burn, lag));
-    return rcpp_result_gen;
-END_RCPP
-}
-// rtPVII
-arma::mat rtPVII(int n, const double N, const double nu, const arma::vec mu, const arma::mat Sigma, const arma::vec a, const arma::vec b, int burn, int lag);
-RcppExport SEXP _relliptical_rtPVII(SEXP nSEXP, SEXP NSEXP, SEXP nuSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type n(nSEXP);
-    Rcpp::traits::input_parameter< const double >::type N(NSEXP);
-    Rcpp::traits::input_parameter< const double >::type nu(nuSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type a(aSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type b(bSEXP);
-    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
-    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
-    rcpp_result_gen = Rcpp::wrap(rtPVII(n, N, nu, mu, Sigma, a, b, burn, lag));
-    return rcpp_result_gen;
-END_RCPP
-}
-// rtslash
-arma::mat rtslash(int n, const double nu, const arma::vec mu, const arma::mat Sigma, const arma::vec a, const arma::vec b, int burn, int lag);
-RcppExport SEXP _relliptical_rtslash(SEXP nSEXP, SEXP nuSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type n(nSEXP);
-    Rcpp::traits::input_parameter< const double >::type nu(nuSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type a(aSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type b(bSEXP);
-    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
-    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
-    rcpp_result_gen = Rcpp::wrap(rtslash(n, nu, mu, Sigma, a, b, burn, lag));
-    return rcpp_result_gen;
-END_RCPP
-}
-// rtCN
-arma::mat rtCN(int n, const double nu, const double rho, const arma::vec mu, const arma::mat Sigma, const arma::vec a, const arma::vec b, int burn, int lag);
-RcppExport SEXP _relliptical_rtCN(SEXP nSEXP, SEXP nuSEXP, SEXP rhoSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type n(nSEXP);
-    Rcpp::traits::input_parameter< const double >::type nu(nuSEXP);
-    Rcpp::traits::input_parameter< const double >::type rho(rhoSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type a(aSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type b(bSEXP);
-    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
-    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
-    rcpp_result_gen = Rcpp::wrap(rtCN(n, nu, rho, mu, Sigma, a, b, burn, lag));
-    return rcpp_result_gen;
-END_RCPP
-}
-// randomG
-arma::mat randomG(int n, arma::vec mu, arma::mat Sigma, arma::vec a, arma::vec b, Function gFUN, Function ginvFUN, int burn, int lag);
-RcppExport SEXP _relliptical_randomG(SEXP nSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP gFUNSEXP, SEXP ginvFUNSEXP, SEXP burnSEXP, SEXP lagSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type n(nSEXP);
-    Rcpp::traits::input_parameter< arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< arma::vec >::type a(aSEXP);
-    Rcpp::traits::input_parameter< arma::vec >::type b(bSEXP);
-    Rcpp::traits::input_parameter< Function >::type gFUN(gFUNSEXP);
-    Rcpp::traits::input_parameter< Function >::type ginvFUN(ginvFUNSEXP);
-    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
-    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
-    rcpp_result_gen = Rcpp::wrap(randomG(n, mu, Sigma, a, b, gFUN, ginvFUN, burn, lag));
-    return rcpp_result_gen;
-END_RCPP
-}
 // Tmoment
-Rcpp::List Tmoment(const arma::vec mu, const arma::mat Sigma, const double nu, const arma::vec lower, const arma::vec upper, int n, int burn, int thinning);
+Rcpp::List Tmoment(const arma::vec& mu, const arma::mat& Sigma, double nu, const arma::vec& lower, const arma::vec& upper, int n, int burn, int thinning);
 RcppExport SEXP _relliptical_Tmoment(SEXP muSEXP, SEXP SigmaSEXP, SEXP nuSEXP, SEXP lowerSEXP, SEXP upperSEXP, SEXP nSEXP, SEXP burnSEXP, SEXP thinningSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const double >::type nu(nuSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type lower(lowerSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type upper(upperSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< double >::type nu(nuSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type lower(lowerSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type upper(upperSEXP);
     Rcpp::traits::input_parameter< int >::type n(nSEXP);
     Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
     Rcpp::traits::input_parameter< int >::type thinning(thinningSEXP);
@@ -158,15 +30,15 @@ BEGIN_RCPP
 END_RCPP
 }
 // Nmoment
-Rcpp::List Nmoment(const arma::vec mu, const arma::mat Sigma, const arma::vec lower, const arma::vec upper, int n, int burn, int thinning);
+Rcpp::List Nmoment(const arma::vec& mu, const arma::mat& Sigma, const arma::vec& lower, const arma::vec& upper, int n, int burn, int thinning);
 RcppExport SEXP _relliptical_Nmoment(SEXP muSEXP, SEXP SigmaSEXP, SEXP lowerSEXP, SEXP upperSEXP, SEXP nSEXP, SEXP burnSEXP, SEXP thinningSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type lower(lowerSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type upper(upperSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type lower(lowerSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type upper(upperSEXP);
     Rcpp::traits::input_parameter< int >::type n(nSEXP);
     Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
     Rcpp::traits::input_parameter< int >::type thinning(thinningSEXP);
@@ -175,16 +47,16 @@ BEGIN_RCPP
 END_RCPP
 }
 // PEmoment
-Rcpp::List PEmoment(const arma::vec mu, const arma::mat Sigma, const double beta, const arma::vec lower, const arma::vec upper, int n, int burn, int thinning);
+Rcpp::List PEmoment(const arma::vec& mu, const arma::mat& Sigma, double beta, const arma::vec& lower, const arma::vec& upper, int n, int burn, int thinning);
 RcppExport SEXP _relliptical_PEmoment(SEXP muSEXP, SEXP SigmaSEXP, SEXP betaSEXP, SEXP lowerSEXP, SEXP upperSEXP, SEXP nSEXP, SEXP burnSEXP, SEXP thinningSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const double >::type beta(betaSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type lower(lowerSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type upper(upperSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< double >::type beta(betaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type lower(lowerSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type upper(upperSEXP);
     Rcpp::traits::input_parameter< int >::type n(nSEXP);
     Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
     Rcpp::traits::input_parameter< int >::type thinning(thinningSEXP);
@@ -193,17 +65,17 @@ BEGIN_RCPP
 END_RCPP
 }
 // PVIImoment
-Rcpp::List PVIImoment(const arma::vec mu, const arma::mat Sigma, const double N, const double nu, const arma::vec lower, const arma::vec upper, int n, int burn, int thinning);
+Rcpp::List PVIImoment(const arma::vec& mu, const arma::mat& Sigma, double N, double nu, const arma::vec& lower, const arma::vec& upper, int n, int burn, int thinning);
 RcppExport SEXP _relliptical_PVIImoment(SEXP muSEXP, SEXP SigmaSEXP, SEXP NSEXP, SEXP nuSEXP, SEXP lowerSEXP, SEXP upperSEXP, SEXP nSEXP, SEXP burnSEXP, SEXP thinningSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const double >::type N(NSEXP);
-    Rcpp::traits::input_parameter< const double >::type nu(nuSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type lower(lowerSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type upper(upperSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< double >::type N(NSEXP);
+    Rcpp::traits::input_parameter< double >::type nu(nuSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type lower(lowerSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type upper(upperSEXP);
     Rcpp::traits::input_parameter< int >::type n(nSEXP);
     Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
     Rcpp::traits::input_parameter< int >::type thinning(thinningSEXP);
@@ -212,16 +84,16 @@ BEGIN_RCPP
 END_RCPP
 }
 // Slashmoment
-Rcpp::List Slashmoment(const arma::vec mu, const arma::mat Sigma, const double nu, const arma::vec lower, const arma::vec upper, int n, int burn, int thinning);
+Rcpp::List Slashmoment(const arma::vec& mu, const arma::mat& Sigma, double nu, const arma::vec& lower, const arma::vec& upper, int n, int burn, int thinning);
 RcppExport SEXP _relliptical_Slashmoment(SEXP muSEXP, SEXP SigmaSEXP, SEXP nuSEXP, SEXP lowerSEXP, SEXP upperSEXP, SEXP nSEXP, SEXP burnSEXP, SEXP thinningSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const double >::type nu(nuSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type lower(lowerSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type upper(upperSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< double >::type nu(nuSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type lower(lowerSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type upper(upperSEXP);
     Rcpp::traits::input_parameter< int >::type n(nSEXP);
     Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
     Rcpp::traits::input_parameter< int >::type thinning(thinningSEXP);
@@ -230,17 +102,17 @@ BEGIN_RCPP
 END_RCPP
 }
 // CNmoment
-Rcpp::List CNmoment(const arma::vec mu, const arma::mat Sigma, const double nu, const double rho, const arma::vec lower, const arma::vec upper, int n, int burn, int thinning);
+Rcpp::List CNmoment(const arma::vec& mu, const arma::mat& Sigma, double nu, double rho, const arma::vec& lower, const arma::vec& upper, int n, int burn, int thinning);
 RcppExport SEXP _relliptical_CNmoment(SEXP muSEXP, SEXP SigmaSEXP, SEXP nuSEXP, SEXP rhoSEXP, SEXP lowerSEXP, SEXP upperSEXP, SEXP nSEXP, SEXP burnSEXP, SEXP thinningSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< const arma::vec >::type mu(muSEXP);
-    Rcpp::traits::input_parameter< const arma::mat >::type Sigma(SigmaSEXP);
-    Rcpp::traits::input_parameter< const double >::type nu(nuSEXP);
-    Rcpp::traits::input_parameter< const double >::type rho(rhoSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type lower(lowerSEXP);
-    Rcpp::traits::input_parameter< const arma::vec >::type upper(upperSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< double >::type nu(nuSEXP);
+    Rcpp::traits::input_parameter< double >::type rho(rhoSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type lower(lowerSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type upper(upperSEXP);
     Rcpp::traits::input_parameter< int >::type n(nSEXP);
     Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
     Rcpp::traits::input_parameter< int >::type thinning(thinningSEXP);
@@ -248,21 +120,169 @@ BEGIN_RCPP
     return rcpp_result_gen;
 END_RCPP
 }
+// rtnormal
+arma::mat rtnormal(int n, const arma::vec& mu, const arma::mat& Sigma, const arma::vec& a, const arma::vec& b, int burn, int lag);
+RcppExport SEXP _relliptical_rtnormal(SEXP nSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type a(aSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type b(bSEXP);
+    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
+    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
+    rcpp_result_gen = Rcpp::wrap(rtnormal(n, mu, Sigma, a, b, burn, lag));
+    return rcpp_result_gen;
+END_RCPP
+}
+// rttrunc
+arma::mat rttrunc(int n, double nu, const arma::vec& mu, const arma::mat& Sigma, const arma::vec& a, const arma::vec& b, int burn, int lag);
+RcppExport SEXP _relliptical_rttrunc(SEXP nSEXP, SEXP nuSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    Rcpp::traits::input_parameter< double >::type nu(nuSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type a(aSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type b(bSEXP);
+    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
+    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
+    rcpp_result_gen = Rcpp::wrap(rttrunc(n, nu, mu, Sigma, a, b, burn, lag));
+    return rcpp_result_gen;
+END_RCPP
+}
+// rtPE
+arma::mat rtPE(int n, double beta, const arma::vec& mu, const arma::mat& Sigma, const arma::vec& a, const arma::vec& b, int burn, int lag);
+RcppExport SEXP _relliptical_rtPE(SEXP nSEXP, SEXP betaSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    Rcpp::traits::input_parameter< double >::type beta(betaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type a(aSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type b(bSEXP);
+    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
+    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
+    rcpp_result_gen = Rcpp::wrap(rtPE(n, beta, mu, Sigma, a, b, burn, lag));
+    return rcpp_result_gen;
+END_RCPP
+}
+// rtPVII
+arma::mat rtPVII(int n, double N, double nu, const arma::vec& mu, const arma::mat& Sigma, const arma::vec& a, const arma::vec& b, int burn, int lag);
+RcppExport SEXP _relliptical_rtPVII(SEXP nSEXP, SEXP NSEXP, SEXP nuSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    Rcpp::traits::input_parameter< double >::type N(NSEXP);
+    Rcpp::traits::input_parameter< double >::type nu(nuSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type a(aSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type b(bSEXP);
+    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
+    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
+    rcpp_result_gen = Rcpp::wrap(rtPVII(n, N, nu, mu, Sigma, a, b, burn, lag));
+    return rcpp_result_gen;
+END_RCPP
+}
+// rtslash
+arma::mat rtslash(int n, double nu, const arma::vec& mu, const arma::mat& Sigma, const arma::vec& a, const arma::vec& b, int burn, int lag);
+RcppExport SEXP _relliptical_rtslash(SEXP nSEXP, SEXP nuSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    Rcpp::traits::input_parameter< double >::type nu(nuSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type a(aSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type b(bSEXP);
+    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
+    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
+    rcpp_result_gen = Rcpp::wrap(rtslash(n, nu, mu, Sigma, a, b, burn, lag));
+    return rcpp_result_gen;
+END_RCPP
+}
+// rtCN
+arma::mat rtCN(int n, double nu, double rho, const arma::vec& mu, const arma::mat& Sigma, const arma::vec& a, const arma::vec& b, int burn, int lag);
+RcppExport SEXP _relliptical_rtCN(SEXP nSEXP, SEXP nuSEXP, SEXP rhoSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP burnSEXP, SEXP lagSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    Rcpp::traits::input_parameter< double >::type nu(nuSEXP);
+    Rcpp::traits::input_parameter< double >::type rho(rhoSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type a(aSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type b(bSEXP);
+    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
+    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
+    rcpp_result_gen = Rcpp::wrap(rtCN(n, nu, rho, mu, Sigma, a, b, burn, lag));
+    return rcpp_result_gen;
+END_RCPP
+}
+// randomG
+arma::mat randomG(int n, const arma::vec& mu, const arma::mat& Sigma, const arma::vec& a, const arma::vec& b, Function gFUN, Function ginvFUN, int burn, int lag);
+RcppExport SEXP _relliptical_randomG(SEXP nSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP gFUNSEXP, SEXP ginvFUNSEXP, SEXP burnSEXP, SEXP lagSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type a(aSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type b(bSEXP);
+    Rcpp::traits::input_parameter< Function >::type gFUN(gFUNSEXP);
+    Rcpp::traits::input_parameter< Function >::type ginvFUN(ginvFUNSEXP);
+    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
+    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
+    rcpp_result_gen = Rcpp::wrap(randomG(n, mu, Sigma, a, b, gFUN, ginvFUN, burn, lag));
+    return rcpp_result_gen;
+END_RCPP
+}
+// randomG_numeric
+arma::mat randomG_numeric(int n, const arma::vec& mu, const arma::mat& Sigma, const arma::vec& a, const arma::vec& b, Function gFUN, int burn, int lag, double tol);
+RcppExport SEXP _relliptical_randomG_numeric(SEXP nSEXP, SEXP muSEXP, SEXP SigmaSEXP, SEXP aSEXP, SEXP bSEXP, SEXP gFUNSEXP, SEXP burnSEXP, SEXP lagSEXP, SEXP tolSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type Sigma(SigmaSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type a(aSEXP);
+    Rcpp::traits::input_parameter< const arma::vec& >::type b(bSEXP);
+    Rcpp::traits::input_parameter< Function >::type gFUN(gFUNSEXP);
+    Rcpp::traits::input_parameter< int >::type burn(burnSEXP);
+    Rcpp::traits::input_parameter< int >::type lag(lagSEXP);
+    Rcpp::traits::input_parameter< double >::type tol(tolSEXP);
+    rcpp_result_gen = Rcpp::wrap(randomG_numeric(n, mu, Sigma, a, b, gFUN, burn, lag, tol));
+    return rcpp_result_gen;
+END_RCPP
+}
 
 static const R_CallMethodDef CallEntries[] = {
-    {"_relliptical_rttrunc", (DL_FUNC) &_relliptical_rttrunc, 8},
-    {"_relliptical_rtnormal", (DL_FUNC) &_relliptical_rtnormal, 7},
-    {"_relliptical_rtPE", (DL_FUNC) &_relliptical_rtPE, 8},
-    {"_relliptical_rtPVII", (DL_FUNC) &_relliptical_rtPVII, 9},
-    {"_relliptical_rtslash", (DL_FUNC) &_relliptical_rtslash, 8},
-    {"_relliptical_rtCN", (DL_FUNC) &_relliptical_rtCN, 9},
-    {"_relliptical_randomG", (DL_FUNC) &_relliptical_randomG, 9},
     {"_relliptical_Tmoment", (DL_FUNC) &_relliptical_Tmoment, 8},
     {"_relliptical_Nmoment", (DL_FUNC) &_relliptical_Nmoment, 7},
     {"_relliptical_PEmoment", (DL_FUNC) &_relliptical_PEmoment, 8},
     {"_relliptical_PVIImoment", (DL_FUNC) &_relliptical_PVIImoment, 9},
     {"_relliptical_Slashmoment", (DL_FUNC) &_relliptical_Slashmoment, 8},
     {"_relliptical_CNmoment", (DL_FUNC) &_relliptical_CNmoment, 9},
+    {"_relliptical_rtnormal", (DL_FUNC) &_relliptical_rtnormal, 7},
+    {"_relliptical_rttrunc", (DL_FUNC) &_relliptical_rttrunc, 8},
+    {"_relliptical_rtPE", (DL_FUNC) &_relliptical_rtPE, 8},
+    {"_relliptical_rtPVII", (DL_FUNC) &_relliptical_rtPVII, 9},
+    {"_relliptical_rtslash", (DL_FUNC) &_relliptical_rtslash, 8},
+    {"_relliptical_rtCN", (DL_FUNC) &_relliptical_rtCN, 9},
+    {"_relliptical_randomG", (DL_FUNC) &_relliptical_randomG, 9},
+    {"_relliptical_randomG_numeric", (DL_FUNC) &_relliptical_randomG_numeric, 9},
     {NULL, NULL, 0}
 };
 

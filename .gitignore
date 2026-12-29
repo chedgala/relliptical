@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+CRAN-SUBMISSION
+*.tar.gz
+*.Rcheck
+src/*.o
+src/*.dll
+src/*.so

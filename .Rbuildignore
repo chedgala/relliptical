@@ -1,4 +1,10 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^\.Rhistory$
+^\.RData$
 ^README\.Rmd$
 ^cran-comments\.md$
+^reports$
+^CRAN-SUBMISSION$
+\.tar\.gz$
+\.Rcheck$
