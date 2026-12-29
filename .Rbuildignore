@@ -3,6 +3,8 @@
 ^\.Rhistory$
 ^\.RData$
 ^README\.Rmd$
+^README\.md$
+^man/figures$
 ^cran-comments\.md$
 ^reports$
 ^CRAN-SUBMISSION$
